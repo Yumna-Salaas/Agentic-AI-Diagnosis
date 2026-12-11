@@ -1,0 +1,5 @@
+method,eligible_cases,attempts,saw,saw_pct,cited,cited_pct,cited_delta_vs_fixed_pp,delta_95_low_pp,delta_95_high_pp,answered,abstained,invalid,mean_prompt_tokens,mean_generated_tokens,mean_total_tokens,mean_attempt_seconds,gpu
+fixed,68,204,177,86.76,128,62.75,0.0,0.0,0.0,204,0,0,1487.0,129.9,1617.0,13.46,NVIDIA L4
+adaptive,68,204,177,86.76,132,64.71,1.96,-2.01,6.37,204,0,0,1538.0,119.3,1657.3,12.42,NVIDIA L4
+log_tail,68,204,171,83.82,123,60.29,-2.45,-9.8,4.69,204,0,0,1418.8,130.5,1549.2,13.5,NVIDIA L4
+ranked_excerpts,68,204,189,92.65,168,82.35,19.61,6.49,33.33,195,0,9,1538.5,62.2,1600.7,6.77,NVIDIA L4
